@@ -13,7 +13,7 @@ We have memorized orange as the main color we're going to follow, tracking the (
 ![PROTOTYPE](https://i.pinimg.com/originals/82/07/25/820725bb829b4f04af4622840ad1f2b4.png)
 
 ## CONCLUSIONS
-
+NO COMENTS
 
 
 
