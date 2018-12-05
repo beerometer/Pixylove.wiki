@@ -19,7 +19,8 @@ At first we wanted to relate the servos and the pixy cam in a set with the ardui
 We have found that the pixy cam can work together with the servos without the need for a joint code.
 And putting it into practice the servos worked well and detected and followed the color as it should.
 Thanks to Pixy people and the code they share.
-
+### VIDEO
+[PIXY](https://youtu.be/d97tdIxTyxw)
 
 
 
