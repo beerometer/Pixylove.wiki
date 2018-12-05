@@ -1,0 +1,17 @@
+# PIXY PANAND TILIT
+Pixy pt is a prototype of a security camera. It memorize colors, so we  track and follow objects in order to resemble a real camera. 
+The system works with two servos, one pixy cam, a wood frame for the pixy and the servos, and a aluminium wire to trnasmit the motion/movement from the servos to the pixy.
+
+We have created a proto with porexpan, and a sphere of plastic to protect the camera. 
+
+We have memorized orange as the main color we're going to follow, tracking the (y) and (x) position of the block recognized by the pixy, and then we calculate the difference between the center potion (x) and (y) form the servo and the block. Translating this info to angles with the arduino, we sent directly that info to the pixy so we don't have to connect the pixy with the arduino and the computer.
+## FLOW DIAGRAM
+
+
+
+## CONCLUSIONS
+
+
+
+
+
