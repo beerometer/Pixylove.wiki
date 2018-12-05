@@ -6,7 +6,8 @@ We have created a proto with porexpan, and a sphere of plastic to protect the ca
 
 We have memorized orange as the main color we're going to follow, tracking the (y) and (x) position of the block recognized by the pixy, and then we calculate the difference between the center potion (x) and (y) form the servo and the block. Translating this info to angles with the arduino, we sent directly that info to the pixy so we don't have to connect the pixy with the arduino and the computer.
 ## COMPONENTS
-![COMPONENTS](https://i.pinimg.com/originals/0e/c2/9e/0ec29ec7409059036e1be043c4b991b5)
+![COMPONENTS]
+(https://i.pinimg.com/originals/0e/c2/9e/0ec29ec7409059036e1be043c4b991b5)
 ## FLOWDIAGRAM
 ![FLOWDIAGRAM](https://i.pinimg.com/originals/3b/ad/66/3bad6686ace2bb599dffd3e7370b4454.png)
 ## PROTOTYPE
