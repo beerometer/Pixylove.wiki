@@ -8,8 +8,10 @@ We have memorized orange as the main color we're going to follow, tracking the (
 ## FLOW DIAGRAM
 
 
-
+![FLOWDIAGRAM](https://i.pinimg.com/originals/3b/ad/66/3bad6686ace2bb599dffd3e7370b4454.png)
 ## CONCLUSIONS
+
+
 
 
 
