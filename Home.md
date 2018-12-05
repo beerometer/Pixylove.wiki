@@ -13,7 +13,12 @@ We have memorized orange as the main color we're going to follow, tracking the (
 ![PROTOTYPE](https://i.pinimg.com/originals/82/07/25/820725bb829b4f04af4622840ad1f2b4.png)
 
 ## CONCLUSIONS
-NO COMENTS
+
+It has been a very interesting project to carry out.
+At first we wanted to relate the servos and the pixy cam in a set with the arduino and a code to elaborate, but when searching and trying to relate it, the servos did not work together with the pixy the way we wanted, so looking for information and help forums.
+We have found that the pixy cam can work together with the servos without the need for a joint code.
+And putting it into practice the servos worked well and detected and followed the color as it should.
+Thanks to Pixy people and the code they share.
 
 
 
