@@ -5,6 +5,8 @@ The system works with two servos, one pixy cam, a wood frame for the pixy and th
 We have created a proto with porexpan, and a sphere of plastic to protect the camera. 
 
 We have memorized orange as the main color we're going to follow, tracking the (y) and (x) position of the block recognized by the pixy, and then we calculate the difference between the center potion (x) and (y) form the servo and the block. Translating this info to angles with the arduino, we sent directly that info to the pixy so we don't have to connect the pixy with the arduino and the computer.
+## PROTOTYPE
+https://i.pinimg.com/originals/82/07/25/820725bb829b4f04af4622840ad1f2b4.png
 ## FLOW DIAGRAM
 
 
