@@ -20,7 +20,7 @@ We have found that the pixy cam can work together with the servos without the ne
 And putting it into practice the servos worked well and detected and followed the color as it should.
 Thanks to Pixy people and the code they share.
 ### VIDEO
-[PIXY](https://youtu.be/d97tdIxTyxw)
+[OURPIXYVIDEO](https://youtu.be/d97tdIxTyxw)
 
 
 
